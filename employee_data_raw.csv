@@ -1,0 +1,22 @@
+Employee_ID,Name,Department,Age,Experience_Years,Salary,Performance_Score,Projects_Completed
+101,Rahul,IT,22.0,1,25000.0,78,3.0
+102,Aman,HR,24.0,2,28000.0,82,4.0
+103,Priya,Sales,23.0,2,30000.0,85,5.0
+104,Rohit,IT,25.0,3,27000.0,75,3.0
+105,Neha,Finance,26.0,4,32000.0,88,6.0
+106,Ankit,HR,23.0,2,26000.0,79,3.0
+107,Pooja,Sales,24.0,3,35000.0,91,7.0
+108,Karan,IT,27.0,5,40000.0,94,8.0
+109,Sneha,Finance,22.0,1,29000.0,84,4.0
+110,Vikas,Sales,26.0,4,31000.0,86,5.0
+111,Meena,IT,28.0,6,45000.0,92,9.0
+112,Arjun,HR,25.0,3,33000.0,81,5.0
+113,Kavita,Finance,29.0,7,48000.0,95,10.0
+114,Ravi,Sales,27.0,5,38000.0,89,7.0
+115,Simran,IT,24.0,2,29000.0,83,4.0
+116,Deepak,HR,,4,34000.0,80,5.0
+117,Nisha,Finance,26.0,5,,90,7.0
+118,Mohit,Sales,23.0,2,28000.0,77,
+119,Isha,it ,28.0,6,42000.0,93,8.0
+120,Varun,Sales,25.0,3,36000.0,87,6.0
+120,Varun,Sales,25.0,3,36000.0,87,6.0
