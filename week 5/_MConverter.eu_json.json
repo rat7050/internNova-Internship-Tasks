@@ -1,0 +1,14 @@
+{
+  "name": "Mosaic Pro",
+  "dataColors": [
+    "#D85A30",
+    "#1D9E75",
+    "#378ADD",
+    "#EF9F27",
+    "#D4537E",
+    "#888780"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#2C2C2A",
+  "tableAccent": "#1D9E75"
+}
